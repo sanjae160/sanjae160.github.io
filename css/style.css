@@ -1,15 +1,30 @@
-.myphoto{
-	width:96%;
 
-}
-.myphoto{
-	height: 80%;
-
-}
 .myphoto2{
 	width:100%;
 }
 
 body{
 	background-color:#b342f5;
+}
+
+h1{
+   color: purple;
+}
+
+.rapunzel{
+
+	color: red;
+	font-weight: bold;
+}
+.titlos{
+
+	font-size: 80px;
+}
+
+
+.myphoto {
+	width:100%;
+}
+.myphoto3 {
+	width:100%;
 }
